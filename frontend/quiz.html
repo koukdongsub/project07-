@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>퀴즈 풀기</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html" class="back-btn">← 목록으로</a>
+    <div id="quizTitle" class="quiz-page-title"></div>
+  </header>
+  <main class="quiz-main">
+    <div id="progressBar" class="progress-wrap">
+      <div id="progressFill" class="progress-fill"></div>
+      <span id="progressText">0 / 0</span>
+    </div>
+    <div id="quizCard" class="quiz-card hidden">
+      <p id="questionText" class="question-text"></p>
+      <p id="hintText" class="hint-text"></p>
+      <div class="answer-wrap">
+        <input type="text" id="answerInput" placeholder="답을 입력하세요" autocomplete="off"/>
+        <button id="submitBtn" onclick="submitAnswer()">제출</button>
+      </div>
+      <div id="resultBox" class="result-box hidden"></div>
+      <button id="nextBtn" class="next-btn hidden" onclick="nextQuestion()">다음 문제 →</button>
+    </div>
+    <div id="finishScreen" class="finish-screen hidden">
+      <h2>🎉 퀴즈 완료!</h2>
+      <p id="scoreText"></p>
+      <button onclick="location.href='index.html'">목록으로 돌아가기</button>
+      <button onclick="restartQuiz()">다시 풀기</button>
+    </div>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/quiz.js"></script>
+</body>
+</html>

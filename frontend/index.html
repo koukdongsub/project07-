@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>퀴즈 플랫폼</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🧠 퀴즈마추기</div>
+    <nav id="categoryNav">
+      <button class="cat-btn active" data-cat="all">전체</button>
+      <button class="cat-btn" data-cat="상식">상식</button>
+      <button class="cat-btn" data-cat="게임">게임</button>
+      <button class="cat-btn" data-cat="음악">음악</button>
+      <button class="cat-btn" data-cat="인물">인물</button>
+    </nav>
+  </header>
+  <main>
+    <div id="quizList" class="quiz-grid"></div>
+  </main>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
